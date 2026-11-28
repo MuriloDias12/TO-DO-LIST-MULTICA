@@ -1,0 +1,9 @@
+{
+  "name": "@taskflow/e2e",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:e2e": "node -e \"console.log('Sem testes E2E ainda: o Playwright entra na issue #22.')\""
+  }
+}

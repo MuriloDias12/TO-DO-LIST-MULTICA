@@ -88,17 +88,17 @@ taskflow/
 
 Campos da tarefa:
 
-| Campo                                     | Tipo           | Regras                                                      |
-| ----------------------------------------- | -------------- | ----------------------------------------------------------- |
-| título                                    | texto          | obrigatório, 1–200 caracteres                               |
-| descrição                                 | texto          | opcional, até 2000 caracteres                               |
-| status                                    | enum           | `pendente`, `em_andamento`, `concluida` (padrão `pendente`) |
-| prioridade                                | enum           | `baixa`, `media`, `alta` (padrão `media`)                   |
-| vencimento                                | data           | opcional                                                    |
-| lista                                     | referência     | obrigatória (padrão Inbox)                                  |
-| tags                                      | lista de texto | opcional, até 10 tags de até 30 caracteres                  |
-| posição                                   | inteiro        | ordenação manual dentro da lista                            |
-| criada_em / atualizada_em / concluida_em  | timestamp      | automáticos                                                 |
+| Campo                                    | Tipo           | Regras                                                      |
+| ---------------------------------------- | -------------- | ----------------------------------------------------------- |
+| título                                   | texto          | obrigatório, 1–200 caracteres                               |
+| descrição                                | texto          | opcional, até 2000 caracteres                               |
+| status                                   | enum           | `pendente`, `em_andamento`, `concluida` (padrão `pendente`) |
+| prioridade                               | enum           | `baixa`, `media`, `alta` (padrão `media`)                   |
+| vencimento                               | data           | opcional                                                    |
+| lista                                    | referência     | obrigatória (padrão Inbox)                                  |
+| tags                                     | lista de texto | opcional, até 10 tags de até 30 caracteres                  |
+| posição                                  | inteiro        | ordenação manual dentro da lista                            |
+| criada_em / atualizada_em / concluida_em | timestamp      | automáticos                                                 |
 
 - Marcar como concluída preenche `concluida_em`; reabrir limpa o campo.
 
